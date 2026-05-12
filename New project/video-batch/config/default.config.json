@@ -1,0 +1,38 @@
+{
+  "outputDir": "video-batch/output",
+  "tempDir": "video-batch/output/tmp",
+  "audio": {
+    "model": "gpt-4o-mini-tts",
+    "voice": "alloy",
+    "format": "mp3",
+    "speed": 1
+  },
+  "transcription": {
+    "model": "gpt-4o-transcribe"
+  },
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "backgroundColor": "black"
+  },
+  "chatTemplate": {
+    "introHoldSeconds": 0.4,
+    "outroHoldSeconds": 0.4,
+    "minImageSeconds": 2.4,
+    "zoomStart": 1,
+    "zoomEnd": 1.12,
+    "panPixels": 36,
+    "overlayFontSize": 46,
+    "overlayY": 220
+  },
+  "mix": {
+    "bgmVolume": 0.18,
+    "voiceVolume": 1,
+    "sfxVolume": 0.6
+  },
+  "subtitles": {
+    "maxCharsPerLine": 18,
+    "linesPerBlock": 2
+  }
+}

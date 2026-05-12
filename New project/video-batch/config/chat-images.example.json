@@ -1,0 +1,26 @@
+[
+  {
+    "id": "weire-001",
+    "title": "微热以物换物 反转局",
+    "template": "chat-images",
+    "script": "本来只是一次很普通的以物换物，结果第一张图就已经有点不对劲了。对方一开口，交换条件直接开始离谱升级。看到第三张的时候，我真的有点绷不住了。",
+    "voice": "alloy",
+    "audioSpeed": 1.03,
+    "bgm": "bgm-loop.mp3",
+    "images": [
+      "/Users/macbook-pro/Desktop/谁是卧底.png",
+      "/Users/macbook-pro/Desktop/谁是卧底 (1).png",
+      "/Users/macbook-pro/Desktop/谁是卧底_副本.png"
+    ],
+    "imageCaptions": [
+      "第一张图就开始不对劲",
+      "交换条件越聊越离谱",
+      "第三张直接把人看笑了"
+    ],
+    "chatTemplate": {
+      "zoomEnd": 1.15,
+      "overlayFontSize": 50,
+      "overlayY": 180
+    }
+  }
+]

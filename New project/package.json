@@ -1,0 +1,12 @@
+{
+  "name": "sketch-to-life-demo",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "video:build": "node video-batch/src/cli.js build",
+    "video:plan": "node video-batch/src/cli.js plan",
+    "video:validate": "node video-batch/src/cli.js validate"
+  }
+}

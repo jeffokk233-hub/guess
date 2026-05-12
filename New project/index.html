@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>猜词挑战</title>
+    <link rel="stylesheet" href="/src/styles.css?v=5" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="phone-frame">
+        <header class="status-bar">
+          <span>11:20</span>
+          <div class="status-icons" aria-hidden="true">
+            <span class="signal">
+              <i></i><i></i><i></i><i></i>
+            </span>
+            <span class="wifi"></span>
+            <span class="battery"><b></b></span>
+          </div>
+        </header>
+
+        <section class="top-hero">
+          <div class="hero-actions">
+            <button class="circle-btn" type="button" aria-label="返回">‹</button>
+            <button class="circle-btn ghost" type="button" aria-label="更多">⋯</button>
+          </div>
+
+          <div class="hero-title">
+            <div class="app-icon" aria-hidden="true">🍊</div>
+            <div>
+              <p class="hero-kicker">派对互动玩法</p>
+              <h1>猜词挑战</h1>
+            </div>
+          </div>
+        </section>
+
+        <section class="game-panel">
+          <div class="room-bar">房号：157895</div>
+
+          <section class="summary-card">
+            <div class="secret-word-panel">
+              <p>本轮目标词</p>
+              <strong id="wordDisplay">词语已隐藏</strong>
+              <span id="wordHint">猜中前不会显示答案</span>
+            </div>
+
+            <div class="gauge-panel">
+              <div class="score-panel">
+                <span class="score-label">最高相关度</span>
+                <strong id="bestScoreText">92.1%</strong>
+              </div>
+            </div>
+
+            <div class="best-guess-banner">
+              <span>当前最接近</span>
+              <strong id="bestGuessText">空少</strong>
+              <em id="roundCountText">已猜 18 轮</em>
+            </div>
+          </section>
+
+          <section class="input-card">
+            <form id="guessForm" class="guess-form">
+              <input id="guessInput" name="guess" type="text" maxlength="8" placeholder="输入你猜的词" autocomplete="off" />
+              <button id="guessButton" type="submit">提交猜测</button>
+            </form>
+            <p class="toast" id="toast"></p>
+          </section>
+
+          <section class="players-grid" id="playersGrid"></section>
+        </section>
+      </section>
+    </main>
+
+    <script type="module" src="/src/app.js?v=5"></script>
+  </body>
+</html>

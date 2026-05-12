@@ -1,0 +1,21 @@
+<svg width="720" height="1120" viewBox="0 0 720 1120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="1120" fill="#F6EADB"/>
+  <ellipse cx="360" cy="910" rx="210" ry="64" fill="#D8C2A9"/>
+  <rect x="150" y="698" width="420" height="178" rx="89" fill="#7C5A3F"/>
+  <rect x="188" y="814" width="48" height="182" rx="24" fill="#6A4B32"/>
+  <rect x="300" y="814" width="48" height="204" rx="24" fill="#6A4B32"/>
+  <rect x="418" y="814" width="48" height="204" rx="24" fill="#6A4B32"/>
+  <path d="M534 684C572 648 588 612 582 556C575 489 532 406 507 343C480 276 426 244 370 250C318 255 270 284 244 325C222 360 184 405 174 448C165 489 168 546 197 600C214 632 235 670 259 691L534 684Z" fill="#8C6747"/>
+  <path d="M461 252L486 177L505 256" stroke="#7C5A3F" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M518 252L555 192L550 277" stroke="#7C5A3F" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M538 479C572 531 584 589 565 632C549 668 509 689 471 680C448 675 424 657 424 638C424 621 444 604 454 584C470 552 481 507 487 475C495 434 518 447 538 479Z" fill="#F0D7BB"/>
+  <circle cx="491" cy="410" r="15" fill="#25170E"/>
+  <circle cx="495" cy="405" r="5" fill="white"/>
+  <path d="M562 603C547 612 522 612 501 596" stroke="#5D3C27" stroke-width="12" stroke-linecap="round"/>
+  <path d="M170 476C115 522 92 596 93 659" stroke="#5A3926" stroke-width="18" stroke-linecap="round"/>
+  <path d="M168 444C116 415 81 471 72 548" stroke="#5A3926" stroke-width="16" stroke-linecap="round"/>
+  <path d="M241 319C297 289 386 281 448 309" stroke="#9D7958" stroke-width="12" stroke-linecap="round" opacity="0.65"/>
+  <path d="M205 1002C252 969 286 965 330 999" stroke="#5A3926" stroke-width="10" stroke-linecap="round" opacity="0.24"/>
+  <path d="M315 1021C358 995 398 995 446 1021" stroke="#5A3926" stroke-width="10" stroke-linecap="round" opacity="0.24"/>
+  <path d="M432 1005C472 977 508 975 551 1008" stroke="#5A3926" stroke-width="10" stroke-linecap="round" opacity="0.24"/>
+</svg>
